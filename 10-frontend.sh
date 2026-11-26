@@ -13,7 +13,7 @@ systemctl start nginx &>> $LOGS_FILE
 VALIDATE $? "enable and start nginx"
 
 rm -rf /usr/share/nginx/html/* &>> $LOGS_FILE
-VALIDATE $? removing existing code
+VALIDATE $? "removing existing code"
 
 curl -o /tmp/frontend.zip https://roboshop-artifacts.s3.amazonaws.com/frontend-v3.zip &>> $LOGS_FILE
 cd /usr/share/nginx/html
